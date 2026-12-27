@@ -1,0 +1,7 @@
+build/
+host/build/
+gen/
+*.elf
+*.nds
+*.sav
+__pycache__/

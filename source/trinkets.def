@@ -1,0 +1,160 @@
+// Every trinket: T(id, name, description, rarity, cost). '#' in a description is filled in by trinket_desc().
+// Rarity: 0 common, 1 uncommon, 2 rare, 3 legendary. The icon is assets/trinkets/<id in lower case>.png.
+// The comment names the Balatro joker with the same or the closest effect; tools/assets.py builds docs/TRINKETS.md from it.
+T(KEY, "Rusty Key", "+4 Mult", 0, 3) // Joker
+T(ROS_H, "Ruby Rosary", "Scored Hearts give +3 Mult", 0, 5) // Lusty Joker
+T(ROS_S, "Azure Rosary", "Scored Spades give +3 Mult", 0, 5) // Wrathful Joker
+T(ROS_D, "Sun Rosary", "Scored Diamonds give +3 Mult", 0, 5) // Greedy Joker
+T(ROS_C, "Moss Rosary", "Scored Clubs give +3 Mult", 0, 5) // Gluttonous Joker
+T(BONE, "Old Bone", "+8 Mult if the hand contains a Pair", 0, 4) // Jolly Joker
+T(CHUNK, "Bloody Chunk", "+12 Mult if the hand contains Three of a Kind", 0, 4) // Zany Joker
+T(HORN, "War Horn", "+100 Chips if the hand contains a Straight", 0, 4) // Devious Joker
+T(ORB, "Blood Orb", "+10 Mult if the hand contains a Flush", 0, 4) // Droll Joker
+T(CHEESE, "Rat's Cheese", "+100 Chips, loses 10 with every hand played", 0, 4) // Ice Cream
+T(COIN, "Last Coin", "Earn $4 at the end of each round", 0, 5) // Golden Joker
+T(LANTERN, "Skull Lantern", "Scored face cards give +30 Chips", 0, 4) // Scary Face
+T(JERKY, "Mystery Jerky", "+20 Mult, loses 4 every round", 0, 5) // Popcorn
+T(STONE, "Whetstone", "+30 Chips for each discard you have left", 0, 4) // Banner
+T(FAN, "Funeral Fan", "+15 Mult when you have no discards left", 0, 5) // Mystic Summit
+T(APPLE, "Poison Apple", "X3 Mult. 1 in 4 chance to rot each round", 1, 6) // -
+T(PHIAL, "Ace Elixir", "Scored Aces give +20 Chips and +4 Mult", 0, 4) // Scholar
+T(MASK, "Golden Mask", "Scored face cards have a 1 in 2 chance to give $1", 0, 5) // Business Card
+T(EVEN, "Even Pentacle", "Scored even cards (2-10) give +4 Mult", 0, 4) // Even Steven
+T(ODD, "Odd Pentacle", "Scored odd cards (3-9, Ace) give +30 Chips", 0, 4) // Odd Todd
+T(MIRROR, "Hand Mirror", "The first scored card triggers 2 more times", 1, 6) // Hanging Chad
+T(PHANTOM, "Phantom Mirror", "Copies the trinket to its right", 2, 9) // Blueprint
+T(CRYSTAL, "Scrying Orb", "+2 hand size", 1, 7) // -
+T(LAMP, "Wish Lamp", "+1 hand each round", 1, 7) // -
+T(FLASK, "Deep Flask", "+2 discards each round", 0, 5) // -
+T(DECK, "Marked Deck", "Straights and Flushes only need 4 cards", 1, 7) // Four Fingers
+T(HEAD, "Shrunken Head", "Gains +2 Mult when a hand scores no face cards", 1, 6) // Ride the Bus
+T(RUNE, "Runestone", "Gains +15 Chips when you play a Straight", 1, 5) // Runner
+T(BOOK, "Book of the Dead", "Gains X0.25 Mult for each card destroyed", 2, 8) // -
+T(HOARD, "Dragon Hoard", "+2 Chips for each $1 you have", 1, 6) // Bull
+T(JESTER, "Dead Jester", "+3 Mult for each trinket you hold", 0, 4) // Abstract Joker
+T(EYE_M, "Evil Eye", "X3 Mult on the last hand of the round", 1, 6) // Acrobat
+T(EYE_C, "King's Eye", "Each King held in your hand gives X1.5 Mult", 2, 8) // Baron
+T(HAT, "Moon Hat", "Gains X0.1 Mult for each Moon used", 1, 6) // Constellation
+T(RING_PAIR, "Twin Ring", "X2 Mult if the hand contains a Pair", 2, 8) // The Duo
+T(RING_THREE, "Triad Ring", "X3 Mult if the hand contains Three of a Kind", 2, 8) // The Trio
+T(RING_STR, "Serpent Ring", "X3 Mult if the hand contains a Straight", 2, 8) // The Order
+T(RING_FLUSH, "Blood Pendant", "X2 Mult if the hand contains a Flush", 2, 8) // The Tribe
+T(BOOTS, "Digger's Boots", "Earn $2 for each unused discard at round end", 0, 5) // Delayed Gratification
+T(SKULL, "Cursed Skull", "X4 Mult. Lose $1 with every hand played", 2, 9) // -
+T(SOUL, "Lost Soul", "Saves you once if you reach 25% of the goal", 1, 5) // Mr. Bones
+T(BOX, "Tiny Coffin", "Gains +8 Chips for each card you discard", 1, 6) // -
+T(SCYTHE, "Reaper's Scythe", "A single card played as your first hand is destroyed for $3", 1, 6) // Trading Card
+T(BLADES, "Crossed Blades", "+10 Mult if the hand contains Two Pair", 0, 4) // Mad Joker
+T(WHIP, "Serpent Whip", "+12 Mult if the hand contains a Straight", 0, 4) // Crazy Joker
+T(SHOES, "Dead Man's Shoes", "+50 Chips if the hand contains a Pair", 0, 3) // Sly Joker
+T(TRIDENT, "Rusted Trident", "+100 Chips if the hand contains Three of a Kind", 0, 4) // Wily Joker
+T(GLOVES, "Grave Gloves", "+80 Chips if the hand contains Two Pair", 0, 4) // Clever Joker
+T(GRAPES, "Black Grapes", "+80 Chips if the hand contains a Flush", 0, 4) // Crafty Joker
+T(SLICE, "Last Slice", "+20 Mult if you play 3 cards or fewer", 0, 5) // Half Joker
+T(HOLLOW, "Hollow Helm", "X1 Mult for each empty trinket slot, and X1 for itself (now #)", 1, 8) // Joker Stencil
+T(CAMEO, "Mute Cameo", "Cards held in your hand trigger their effects again", 1, 5) // Mime
+T(CONTRACT, "Devil's Contract", "You can go up to $20 into debt", 0, 2) // Credit Card
+T(KNIFE, "Ritual Knife", "Each fight, eats the trinket to its right and gains twice its sell value as Mult", 1, 6) // Ceremonial Dagger
+T(PILLAR, "Pillar of Salt", "Adds a Stone card to your deck when a fight starts", 1, 6) // Marble Joker
+T(LEDGER, "Ferryman's Ledger", "X4 Mult on every 6th hand you play (#)", 1, 5) // Loyalty Card
+T(SPIDER, "Spider Rune", "Scored 8s have a 1 in 4 chance to create a spell", 0, 5) // 8 Ball
+T(FICKLE, "Fickle Mace", "+0 to +23 Mult, different every hand", 0, 4) // Misprint
+T(DUSK, "Dusk Lamp", "On the last hand of the round, all scored cards trigger again", 1, 5) // Dusk
+T(FIST, "Iron Fist", "Adds twice the lowest rank held in your hand to Mult", 0, 5) // Raised Fist
+T(HOOD, "Haggler's Hood", "1 free reroll in every shop", 0, 4) // Chaos the Clown
+T(SNAIL, "Spiral Snail", "Scored Aces, 2s, 3s, 5s and 8s give +8 Mult", 1, 8) // Fibonacci
+T(GOLEM, "Iron Golem", "X0.2 more Mult for each Iron card in your deck (now #)", 1, 7) // Steel Joker
+T(RAT, "Undead Rat", "Scored 2s, 3s, 4s and 5s trigger again", 1, 6) // Hack
+T(FACES, "Thousand Faces", "Every card counts as a face card", 1, 5) // Pareidolia
+T(BANANA, "Old Banana", "+15 Mult. 1 in 6 chance to rot each round", 0, 5) // Gros Michel
+T(NOVA, "Dying Star", "Adds the times you played this hand type to Mult", 0, 5) // Supernova
+T(STARORB, "Starlight Orb", "1 in 4 chance to level up each hand you play", 1, 5) // Space Joker
+T(EGG, "Gryphon Egg", "Gains $3 of sell value every round", 0, 4) // Egg
+T(CLOAK, "Thief's Cloak", "+3 hands each round, but no discards", 1, 6) // Burglar
+T(SLATE, "Slate Tablet", "X3 Mult if every card held in your hand is a Spade or a Club", 1, 6) // Blackboard
+T(BLOOD, "Twin Blood", "A single card played as your first hand is copied into your deck and hand", 2, 8) // DNA
+T(WATER, "Holy Water", "Every card you play scores", 0, 3) // Splash
+T(BUCKLER, "Blue Buckler", "+2 Chips for each card left to draw", 0, 5) // Blue Joker
+T(THIRDEYE, "Third Eye", "A single 6 played as your first hand is destroyed and creates a spell", 1, 6) // Sixth Sense
+T(STAFF, "Pilgrim's Staff", "Every scored card gains +5 Chips for good", 1, 5) // Hiker
+T(FACELESS, "Faceless Mask", "Earn $5 when you discard 3 or more face cards at once", 0, 4) // Faceless Joker
+T(GOURD, "Green Gourd", "Gains +1 Mult per hand, loses 1 per discard", 0, 4) // Green Joker
+T(PASSAGE, "Rune of Passage", "Creates a spell if the hand is a Straight with an Ace", 0, 4) // Superposition
+T(LIST, "Death List", "Earn $4 if the hand is a #. Changes every round", 0, 4) // To Do List
+T(AMBROSIA, "Ambrosia", "X3 Mult. 1 in 1000 chance to rot each round", 0, 4) // Cavendish
+T(SHARP, "Cardsharp's Knife", "X3 Mult if you already played this hand type this round", 1, 6) // Card Sharp
+T(REFUSAL, "Spiked Refusal", "Gains +3 Mult when you skip a pack", 0, 5) // Red Card
+T(MADNESS, "Seed of Madness", "Each fight except bosses, gains X0.5 Mult and destroys another random trinket", 1, 7) // Madness
+T(CUBE, "Square Rune", "Gains +4 Chips when you play exactly 4 cards", 0, 4) // Square Joker
+T(SEANCE, "Uninvited Guest", "Creates 2 spells if the hand is a Straight Flush", 1, 6) // Seance
+T(ROBBERS, "Grave Robber", "Creates up to 2 common trinkets when a fight starts", 0, 6) // Riff-Raff
+T(FANG, "Vampire Fang", "Gains X0.1 Mult for each enhanced card scored, and drains the enhancement", 1, 7) // Vampire
+T(HOOK, "Grave Hook", "Straights may skip a rank between cards (2 4 5 7 8)", 1, 7) // Shortcut
+T(WRAITH, "Freezing Wraith", "Gains X0.25 Mult for each card added to your deck", 1, 7) // Hologram
+T(BREAD, "Beggar's Bread", "Creates a spell if you play a hand with $4 or less", 2, 8) // Vagabond
+T(WISP, "Nine Wisps", "Earn $1 for each 9 in your deck at round end", 1, 7) // Cloud 9
+T(FLARE, "Rising Flame", "Earn $# at round end. Goes up by $2 for each boss you beat", 1, 6) // Rocket
+T(OBELISK, "Bone Obelisk", "Gains X0.2 Mult for each hand in a row that is not your most played", 2, 8) // Obelisk
+T(GILDING, "Gilding Glove", "Scored face cards become Gilded", 1, 7) // Midas Mask
+T(CHAMPION, "Champion's Helm", "Sell this before or during a boss fight to lift its curse", 1, 5) // Luchador
+T(PORTRAIT, "Old Portrait", "The first scored face card gives X2 Mult", 0, 5) // Photograph
+T(PLATTER, "Offering Plate", "All your trinkets gain $1 of sell value every round", 1, 6) // Gift Card
+T(TURTLE, "Rotting Turtle", "+5 hand size, 1 less every round (now +#)", 1, 6) // Turtle Bean
+T(EROSION, "Tomb Dust", "+4 Mult for each card your deck is smaller than at the start (now +#)", 1, 6) // Erosion
+T(CREST, "Royal Crest", "Face cards held in your hand have a 1 in 2 chance to give $1", 0, 6) // Reserved Parking
+T(LETTER, "Letter From Below", "Earn $5 for each # you discard. Changes every round", 0, 4) // Mail-In Rebate
+T(MOONSTONE, "Miser's Moonstone", "Earn $1 more interest for every $5 you have", 1, 5) // To the Moon
+T(FUMES, "Strange Fumes", "1 in 2 chance to create a spell when you open a pack", 0, 4) // Hallucination
+T(FORTUNE, "Seer's Ball", "+1 Mult for each spell used this run (now +#)", 0, 6) // Fortune Teller
+T(FINGER, "Severed Finger", "+1 hand size", 0, 4) // Juggler
+T(WINE, "Cheap Wine", "+1 discard each round", 0, 4) // Drunkard
+T(GRANITE, "Stone Golem", "+25 Chips for each Stone card in your deck (now +#)", 1, 6) // Stone Joker
+T(CAT, "Black Cat", "Gains X0.25 Mult each time a Lucky card pays out", 1, 6) // Lucky Cat
+T(COLLECTOR, "Collector's Case", "Your uncommon trinkets give X1.5 Mult each", 2, 8) // Baseball Card
+T(FIZZ, "Fizzy Potion", "Sell this to double the loot of your next skip", 1, 6) // Diet Cola
+T(FLASH, "Flash Powder", "Gains +2 Mult for each shop reroll", 1, 5) // Flash Card
+T(TROUSERS, "Burial Trousers", "Gains +2 Mult if the hand contains Two Pair", 1, 6) // Spare Trousers
+T(TOTEM, "Ancient Totem", "Scored # give X1.5 Mult. Changes every round", 2, 8) // Ancient Joker
+T(SAUSAGE, "Blood Sausage", "X2 Mult, loses X0.01 for each card you discard", 1, 6) // Ramen
+T(ELVEN, "Whispering Rune", "Scored 10s and 4s give +10 Chips and +4 Mult", 0, 4) // Walkie Talkie
+T(BREW, "Bubbling Brew", "All scored cards trigger again for the next 10 hands (# left)", 1, 6) // Seltzer
+T(KEEP, "Castle Shield", "Gains +3 Chips for each of the # you discard. Suit changes every round", 1, 6) // Castle
+T(GRIN, "Grinning Skull", "Scored face cards give +5 Mult", 0, 4) // Smiley Face
+T(PYRE, "Funeral Pyre", "Gains X0.25 Mult for each thing you sell. Dies down after a boss", 2, 9) // Campfire
+T(TICKET, "Golden Ticket", "Gilded cards earn $4 when scored", 0, 5) // Golden Ticket
+T(STAGE, "Stage Mask", "Scored face cards trigger again", 1, 6) // Sock and Buskin
+T(CUTLASS, "Pirate's Cutlass", "Adds the sell value of your other trinkets to Mult (now +#)", 0, 4) // Swashbuckler
+T(PLUME, "Bard's Plume", "+2 hand size, -1 hand each round", 1, 6) // Troubadour
+T(DECREE, "Sealed Decree", "Adds a random enhanced card to your deck each fight, and draws it first", 1, 6) // Certificate
+T(DYE, "Murky Dye", "Hearts and Diamonds count as one suit. So do Spades and Clubs", 1, 7) // Smeared Joker
+T(SKIPPER, "Coward's Boots", "X0.25 more Mult for each fight skipped this run (now #)", 1, 6) // Throwback
+T(GEM, "Uncut Gem", "Scored Diamonds earn $1", 1, 7) // Rough Gem
+T(DROP, "Blood Drop", "Scored Hearts have a 1 in 2 chance to give X1.5 Mult", 1, 7) // Bloodstone
+T(ARROW, "Silver Arrow", "Scored Spades give +50 Chips", 1, 7) // Arrowhead
+T(CUDGEL, "Troll's Cudgel", "Scored Clubs give +7 Mult", 1, 7) // Onyx Agate
+T(SHARD, "Crystal Guardian", "Gains X0.75 Mult for each Crystal card that shatters", 1, 6) // Glass Joker
+T(SHOWMAN, "Ringmaster's Hat", "Things you already own may be offered again", 1, 5) // Showman
+T(FLOWERS, "Grave Flowers", "X3 Mult if the scored cards have all 4 suits", 1, 6) // Flower Pot
+T(TINY, "Tiny Skeleton", "Gains +8 Chips for each scored 2", 2, 8) // Wee Joker
+T(ACROBAT, "Fool's Slippers", "+3 discards each round, -1 hand size", 1, 7) // Merry Andy
+T(CLOVER, "Clover Charm", "Doubles all chances (1 in 4 becomes 2 in 4)", 1, 4) // Oops! All 6s
+T(IDOL, "Amber Idol", "Each scored # gives X2 Mult. Changes every round", 2, 6) // The Idol
+T(DOUBLE, "Crossed Eyes", "X2 Mult if a Club and a card of another suit score", 1, 6) // Seeing Double
+T(CAPE, "Red Cape", "Earn $8 when your hand triggers a boss's curse", 1, 7) // Matador
+T(ROPE, "Hangman's Rope", "Gains X0.5 Mult for each Jack discarded this round", 2, 8) // Hit the Road
+T(RING_FOUR, "Coven Ring", "X4 Mult if the hand contains Four of a Kind", 2, 8) // The Family
+T(BERSERK, "Berserker's Helm", "+250 Chips, -2 hand size", 2, 7) // Stuntman
+T(SHROUD, "Ghost Shroud", "After 2 rounds, sell this to copy a random trinket (#)", 2, 8) // Invisible Joker
+T(REFLECT, "Mirror Shield", "Copies your leftmost trinket", 2, 9) // Brainstorm
+T(ORBIT, "Star Compass", "Earn $1 at round end for each different Moon used this run (now $#)", 1, 6) // Satellite
+T(LOCKET, "Queen's Locket", "Each Queen held in your hand gives +13 Mult", 0, 5) // Shoot the Moon
+T(MANUAL, "Alchemist's Manual", "X3 Mult if your deck has 16 or more enhanced cards (now #)", 2, 7) // Driver's License
+T(TAROT, "Whispering Cards", "Creates a spell when a fight starts", 1, 6) // Cartomancer
+T(ASTRO, "Astronomer's Cap", "Moons and Moon Packs in the shop are free", 1, 8) // Astronomer
+T(OFFERING, "Burnt Offering", "Levels up the first hand you discard each round", 2, 8) // Burnt Joker
+T(IRONBOOTS, "Miser's Boots", "+2 Mult for every $5 you have (now +#)", 1, 7) // Bootstraps
+T(CROWN, "Kingslayer's Crown", "Gains X1 Mult when a face card is destroyed", 3, 20) // Caino
+T(SCEPTRE, "Sceptre of the Court", "Scored Kings and Queens give X2 Mult", 3, 20) // Triboulet
+T(YORICK, "Poor Fellow's Skull", "Gains X1 Mult for every 23 cards you discard (# to go)", 3, 20) // Yorick
+T(SAINT, "Saint's Scourge", "Boss curses do nothing", 3, 20) // Chicot
+T(CHALICE, "Bottomless Chalice", "Copies one of your spells or moons when you leave a shop, even without room", 3, 20) // Perkeo
